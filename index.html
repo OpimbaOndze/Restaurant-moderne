@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Saveur Congo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Restaurant Saveur Congo</h1>
+      <p>Bienvenue dans le cœur de la gastronomie congolaise : plats authentiques, saveurs du terroir et ambiance chaleureuse.</p>
+      <a href="#menu" class="btn-primary">Voir notre menu</a>
+    </div>
+  </header> 
+
+  <main>
+    <section class="about" id="about">
+      <div class="section-heading">
+        <h2>À propos de nous</h2>
+        <p>Découvrez la cuisine authentique du Congo Brazzaville avec des recettes traditionnelles et des ingrédients du terroir.</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>Ingrédients locaux</h3>
+          <p>Nous utilisons les meilleurs produits des marchés de Brazzaville pour nos préparations.</p>
+        </div> 
+        <div>
+          <h3>Recettes traditionnelles</h3>
+          <p>Des saveurs du Congo qui ravissent vos papilles et réchauffent votre cœur.</p>
+        </div>
+        <div>
+          <h3>Ambiance familiale</h3>
+          <p>Un restaurant où l'hospitalité congolaise vous accueille avec chaleur et respect.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="section-heading">
+        <h2>Notre menu</h2>
+        <p>Choisissez parmi nos entrées, plats principaux, desserts et boissons.</p>
+      </div>
+
+      <div class="menu-cards" id="menuCards"></div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="section-heading">
+        <h2>Passez votre commande</h2>
+        <p>Remplissez le formulaire ci-dessous pour commander vos plats préférés.</p>
+      </div>
+      <form class="order-form" id="orderForm">
+        <div class="form-group">
+          <label for="name">Nom complet *</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Téléphone *</label>
+          <input type="tel" id="phone" name="phone" required />
+        </div>  
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" />
+        </div>
+        <div class="form-group">
+          <label for="address">Adresse de livraison *</label>
+          <textarea id="address" name="address" rows="3" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="dishes">Sélectionnez vos plats *</label>
+          <div class="dishes-list" id="dishesList"></div>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes spéciales</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Allergies, préférences, etc."></textarea>
+        </div>
+        <div class="order-summary">
+          <h3>Résumé de la commande</h3>
+          <div id="orderSummary"></div>
+          <div class="total">
+            <strong>Total : </strong><span id="totalPrice">0 CFA</span>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary btn-submit">Confirmer la commande</button>
+      </form>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-heading">
+        <h2>Nous contacter</h2>
+        <p>Réservez votre table ou commandez à emporter.</p>
+      </div>
+      <div class="contact-info">
+        <div>
+          <h3>Adresse</h3>
+          <p>Avenue de la Paix, Plateau des 15 Ans, Brazzaville</p>
+        </div>
+        <div>
+          <h3>Téléphone</h3>
+          <p>+242 06 123 45 67</p>
+        </div>
+        <div>
+          <h3>Horaires</h3>
+          <p>Lundi - Dimanche : 11h00 - 22h30</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Restaurant Saveur Congo. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
